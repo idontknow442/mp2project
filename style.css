@@ -1,4 +1,4 @@
-/* Styles the overall page background and text */
+/* Styles the page background and text */
 body {
   font-family: Arial, sans-serif;
   background-color: #f4f4f9;
@@ -10,13 +10,13 @@ body {
 
 /* Styles the top banner */
 header {
-  background-color: #e76f00; /* Classic Java orange */
+  background-color: #e76f00; 
   color: white;
   text-align: center;
   padding: 30px 20px;
 }
 
-/* Styles the white content box in the middle */
+/* Styles the white box in the middle */
 main {
   max-width: 800px;
   margin: 30px auto;
@@ -26,9 +26,8 @@ main {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
-/* Styles all your section titles */
 h2 {
-  color: #007396; /* Classic Java blue */
+  color: #007396; 
   border-bottom: 2px solid #eeeeee;
   padding-bottom: 5px;
   margin-top: 25px;
