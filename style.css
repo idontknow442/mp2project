@@ -6,6 +6,7 @@ body {
   line-height: 6;
   margin: 0;
   padding: 0;
+  font-size: 17px;
 }
 
 /* Styles the top banner */
@@ -19,7 +20,7 @@ header {
 /* Styles the white box in the middle */
 main {
   max-width: 800px;
-  margin: 100px auto;
+  margin: 30px auto;
   background-color: white;
   padding: 30px;
   border-radius: 8px;
