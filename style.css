@@ -3,7 +3,7 @@ body {
   font-family: Arial, sans-serif;
   background-color: #f4f4f9;
   color: #333333;
-  line-height: 1.6;
+  line-height: 3;
   margin: 0;
   padding: 0;
 }
@@ -42,10 +42,3 @@ li {
   margin-bottom: 10px;
 }
 
-/* Styles the bottom text */
-footer {
-  text-align: center;
-  padding: 15px;
-  font-size: 14px;
-  color: #777777;
-}
