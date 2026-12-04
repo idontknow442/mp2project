@@ -19,7 +19,7 @@ header {
 /* Styles the white box in the middle */
 main {
   max-width: 800px;
-  margin: 30px auto;
+  margin: 100px auto;
   background-color: white;
   padding: 30px;
   border-radius: 8px;
