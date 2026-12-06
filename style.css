@@ -1,45 +1,27 @@
-/* Styles the page background and text */
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f9;
-  color: #333333;
-  line-height: 6;
-  margin: 0;
-  padding: 0;
-  font-size: 17px;
+  background-color: #fafafa;
+  color: #222;
+  margin: 20px;
 }
 
-/* Styles the top banner */
 header {
-  background-color: #e76f00; 
-  color: white;
+  background: #ff9900;
+  color: black;
+  padding: 15px;
   text-align: center;
-  padding: 30px 20px;
-}
-
-/* Styles the white box in the middle */
-main {
-  max-width: 800px;
-  margin: 30px auto;
-  background-color: white;
-  padding: 30px;
-  border-radius: 8px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 h2 {
-  color: #007396; 
-  border-bottom: 2px solid #eeeeee;
-  padding-bottom: 5px;
-  margin-top: 25px;
+  color: #b35900;
 }
 
-/* Styles the Works Cited bulleted list */
+main {
+  background: white;
+  padding: 20px;
+  border: 2px dashed #ccc; 
+}
+
 ul {
-  padding-left: 20px;
+  font-size: 14px;
 }
-
-li {
-  margin-bottom: 10px;
-}
-
