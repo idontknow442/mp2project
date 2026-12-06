@@ -1,27 +1,79 @@
+/* Main page styling */
 body {
-  font-family: Arial, sans-serif;
-  background-color: #fafafa;
-  color: #222;
-  margin: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9ecef;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
 }
 
+/* Top title box */
 header {
-  background: #ff9900;
-  color: black;
-  padding: 15px;
+  background-color: #d9534f;
+  color: white;
   text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+/* Links bar */
+nav {
+  background-color: #333333;
+  text-align: center;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f0ad4e;
+  text-decoration: underline;
+}
+
+/* Container for the page */
+main {
+  width: 80%;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* Each individual section box */
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
 }
 
 h2 {
-  color: #b35900;
+  color: #d9534f;
+  border-bottom: 2px solid #eeeeee;
+  padding-bottom: 5px;
 }
 
-main {
-  background: white;
-  padding: 20px;
-  border: 2px dashed #ccc; 
+/* Makes images fit nicely */
+img {
+  display: block;
+  margin: 15px auto;
+  width: 220px;
+  border: 1px solid #dddddd;
 }
 
+/* Works cited list */
 ul {
-  font-size: 14px;
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 8px;
 }
