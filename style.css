@@ -10,7 +10,7 @@ body {
 
 /* Top title box */
 header {
-  background-color: #d9534f;
+  background-color: #9175d6;
   color: white;
   text-align: center;
   padding: 25px;
@@ -35,7 +35,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #f0ad4e;
+  color: #5e4ef0;
   text-decoration: underline;
 }
 
@@ -56,7 +56,7 @@ section {
 }
 
 h2 {
-  color: #d9534f;
+  color: #ad4fd9;
   border-bottom: 2px solid #eeeeee;
   padding-bottom: 5px;
 }
