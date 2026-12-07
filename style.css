@@ -1,83 +1,117 @@
+/* Smooth scrolling when clicking jump links */
+html {
+  scroll-behavior: smooth;
+}
+
 /* Main page styling */
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 30px; 
-  background-color: #e9ecef;
-  color: #222222;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px; /* 30px was huge; 17px is much easier to read */
+  background-color: #f4f5f7;
+  color: #2d3748;
   margin: 0;
   padding: 0;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 /* Top title box */
 header {
-  background-color: #9175d6;
+  background: linear-gradient(135deg, #6b46c1, #9f7aea);
   color: white;
   text-align: center;
-  padding: 25px;
+  padding: 45px 20px;
 }
 
 header h1 {
-  font-size: 2.2em;
-  margin-bottom: 5px;
+  font-size: 2.4rem;
+  margin: 0 0 10px 0;
+  letter-spacing: -0.5px;
 }
 
-/* Links bar */
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Sticky Links Bar */
 nav {
-  background-color: #333333;
+  background-color: #1a202c;
   text-align: center;
-  padding: 12px;
+  padding: 14px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
 nav a {
-  color: white;
+  color: #edf2f7;
   text-decoration: none;
-  margin: 0 15px;
-  font-weight: bold;
-  font-size: 1.05em;
+  margin: 0 18px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
 }
 
 nav a:hover {
-  color: #5e4ef0;
-  text-decoration: underline;
+  color: #b794f4;
 }
 
-/* Container for the page */
+/* Main page container */
 main {
-  width: 80%;
-  max-width: 800px;
-  margin: 20px auto;
+  width: 90%;
+  max-width: 850px;
+  margin: 30px auto;
 }
 
-/* Each individual section box */
+/* Card styling for each section */
 section {
   background-color: white;
-  padding: 20px;
-  margin-bottom: 20px;
-  border: 1px solid #cccccc;
-  border-radius: 6px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden; /* Automatically clears floated images! */
 }
 
 h2 {
-  font-size: 1.6em;
-  color: #ad4fd9;
-  border-bottom: 2px solid #eeeeee;
-  padding-bottom: 5px;
+  font-size: 1.5rem;
+  color: #6b46c1;
+  border-bottom: 2px solid #edf2f7;
+  padding-bottom: 8px;
+  margin-top: 0;
 }
 
-/* Makes images fit */
+h3 {
+  font-size: 1.25rem;
+  color: #4a5568;
+  margin-top: 0;
+}
+
+/* Image styling & text wrapping */
 img {
-  display: block;
-  margin: 15px auto;
-  width: 220px;
-  border: 1px solid #dddddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.img-left {
+  float: left;
+  margin: 5px 22px 12px 0;
+}
+
+.img-right {
+  float: right;
+  margin: 5px 0 12px 22px;
 }
 
 /* Works cited list */
 ul {
-  padding-left: 25px;
+  padding-left: 22px;
+  color: #4a5568;
+  font-size: 0.95rem;
 }
 
 li {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
