@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@600;700&display=swap');
+
 /* Smooth scrolling when clicking jump links */
 html {
   scroll-behavior: smooth;
@@ -5,8 +7,8 @@ html {
 
 /* Main page styling */
 body {
-  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  font-size: 17px; /* 30px was huge; 17px is much easier to read */
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
   background-color: #f4f5f7;
   color: #2d3748;
   margin: 0;
@@ -23,7 +25,8 @@ header {
 }
 
 header h1 {
-  font-size: 2.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 2.2rem;
   margin: 0 0 10px 0;
   letter-spacing: -0.5px;
 }
@@ -46,11 +49,12 @@ nav {
 }
 
 nav a {
+  font-family: 'JetBrains Mono', monospace;
   color: #edf2f7;
   text-decoration: none;
   margin: 0 18px;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   transition: color 0.2s ease;
 }
 
@@ -72,11 +76,12 @@ section {
   margin-bottom: 24px;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-  overflow: hidden; /* Automatically clears floated images! */
+  overflow: hidden;
 }
 
 h2 {
-  font-size: 1.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.45rem;
   color: #6b46c1;
   border-bottom: 2px solid #edf2f7;
   padding-bottom: 8px;
@@ -84,7 +89,8 @@ h2 {
 }
 
 h3 {
-  font-size: 1.25rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.2rem;
   color: #4a5568;
   margin-top: 0;
 }
